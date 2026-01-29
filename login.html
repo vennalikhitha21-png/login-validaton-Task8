@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login Page</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #ac9797c2;
+    }
+    .container {
+        width: 300px;
+        margin: 100px auto;
+        background: white;
+        padding: 20px;
+        border-radius: 5px;
+        box-shadow: 0 0 10px gray;
+    }
+    input {
+        width: 100%;
+        padding: 8px;
+        margin: 8px 0;
+    }
+    button {
+        width: 100%;
+        padding: 8px;
+        background: #007bff;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+    .error {
+        color: red;
+        font-size: 14px;
+    }
+    a {
+        display: block;
+        text-align: center;
+        margin-top: 10px;
+        text-decoration: none;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Login</h2>
+
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    
+    <div class="error" id="errorMsg"></div>
+
+    <button onclick="login()">Login</button>
+
+    <a href="forgot.html">Forgot Password?</a>
+</div>
+
+<script>
+function login() {
+    let user = document.getElementById("username").value;
+    let pass = document.getElementById("password").value;
+    let error = document.getElementById("errorMsg");
+
+    if (user === "" || pass === "") {
+        error.textContent = "All fields are required";
+    } else {
+        alert("Login Successful!");
+        error.textContent = "";
+    }
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,29 @@
+body {
+    font-family: Arial;
+    background: hsla(0, 0%, 95%, 0.812);
+}
+
+.box {
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    background: rgba(183, 166, 166, 0.595);
+    box-shadow: 0 0 10px gray;
+}
+
+input, button {
+    width: 100%;
+    margin: 8px 0;
+    padding: 8px;
+}
+
+button {
+    background: blue;
+    color: white;
+    border: none;
+}
+
+#error {
+    color: red;
+    font-size: 14px;
+}
